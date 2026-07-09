@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>E-Ticket - Booking #27</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .header { text-align: center; margin-bottom: 30px; }
+        .header h1 { color: #667eea; margin: 0; }
+        .section { margin-bottom: 20px; }
+        .section h2 { color: #333; border-bottom: 2px solid #667eea; padding-bottom: 5px; }
+        .info-row { margin: 10px 0; }
+        .info-label { font-weight: bold; display: inline-block; width: 150px; }
+        .qr-code { text-align: center; margin: 30px 0; }
+        .qr-code img { max-width: 200px; height: auto; margin: 10px 0; }
+        .footer { text-align: center; margin-top: 30px; font-style: italic; color: #666; font-size: 10px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>BC-RESERVA E-TICKET</h1>
+        <p>Academic Simulation System</p>
+    </div>
+    
+    <div class="section">
+        <h2>Booking Information</h2>
+        <div class="info-row"><span class="info-label">Booking ID:</span> #27</div>
+        <div class="info-row"><span class="info-label">Booking Type:</span> FLIGHT</div>
+        <div class="info-row"><span class="info-label">Booking Date:</span> January 14, 2026 12:21</div>
+        <div class="info-row"><span class="info-label">Status:</span> Pending</div>
+    </div>
+    
+    <div class="section">
+        <h2>Passenger Information</h2>
+        <div class="info-row"><span class="info-label">Name:</span> Sean Carl Pado</div>
+        <div class="info-row"><span class="info-label">Email:</span> padocarl@gmail.com</div>
+    </div>
+    
+    <div class="section">
+        <h2>Service Details</h2><div class="info-row"><span class="info-label">Airline:</span> Philippine Airlines</div><div class="info-row"><span class="info-label">Route:</span> Manila (MNL) → Clark (CRK)</div><div class="info-row"><span class="info-label">Departure:</span> December 29, 2025 12:00</div></div>
+    
+    <div class="qr-code">
+        <h3>Ticket QR Code</h3><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADIAQMAAACXljzdAAAABlBMVEX///8AAABVwtN+AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAA+klEQVRYheWXuRGEMAxFP+OA0CVQCqVBaS6FEggdMGh12MDOLg1ISkA8J5a+DoBXW8hsAwbCvI3NP/2RYhfeMrtCDvVHj2SST8sVg2Ngf49JMqc+BpHUhyW9FqoVwZ8qcUJ6f8v1rfO5J7dxQKjgn/kgFgN5sA74rSbRhojCHdHaptXuLdmWPGc6AxFgMsVj1IkuQ21VUfgjQKJ+bSGmjUiEdVDxXMCTHPBILmudvMWgIhC5wqLbOqQiaJ33r4nuhBSNwGJVDxUF60B7vDcy0WMnNwHMO2ISmejFdGABc0vaH5gpPhhptdD7W/qpei/k7m9n39LsdBzyah9jA11xVsOHcQAAAABJRU5ErkJggg==" alt="QR Code: BC-20260114-322015" /><p style="font-size: 10px; color: #666; margin-top: 10px;">Booking Reference: BC-20260114-322015</p>
+    </div>
+    
+    <div class="footer">
+        <p>This is an academic simulation ticket. No real services are provided.</p>
+        <p>Generated on: January 14, 2026 12:21</p>
+    </div>
+</body>
+</html>
